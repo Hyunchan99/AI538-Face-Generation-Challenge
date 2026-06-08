@@ -1,0 +1,54 @@
+# Generated submission artifacts (large; should be downloaded separately, not committed)
+*.pkl
+*.zip
+out/
+outputs/
+work/
+fakes/
+snap*/
+
+# Training byproducts
+network-snapshot*.pkl
+metric-fid50k_full.jsonl
+training_options.json
+log.txt
+stats.jsonl
+early_stop*.log
+divergence_watch.log
+preserved_snaps*/
+
+# Datasets (never commit; >10 GB)
+dataset.zip
+noalign_dataset.zip
+noalign_256/
+frames/
+eval_ref/
+raw/
+
+# Cloned NVIDIA SGXL repo (instructions in README to clone separately)
+stylegan-xl/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.cache/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Lockfiles for env captures (kept), but not arbitrary local ones
+!requirements.txt
+!environment.yml
+
+# Anchor provenance (1000 per-image SHA256s, ~700KB)
+!anchor_manifest.json
