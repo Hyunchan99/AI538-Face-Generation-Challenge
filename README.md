@@ -34,8 +34,8 @@ StyleGAN-XL noalign fine-tune output uploaded to the CelebV-HQ leaderboard.
 | `submit_sgxl.py` | the original production script (one of the project scripts). Contains the actual generation + save + verify-twice logic. **Do not edit** — it is the reference implementation that produced the anchor. |
 | `requirements.txt` | `pip freeze` from the Windows env that produced the anchor. **Contains Windows-only entries** (dlib local-path wheel, pywin32 fingerprints). Use for Windows reproduction only. |
 | `environment.yml` | `conda env export` from the same Windows env. Same warning as above. |
-| `Dockerfile` | Linux reproduction path. Installs torch from the cu118 wheel index and a minimal Linux-clean dep set (does NOT consume `requirements.txt`). Clones the NVIDIA SGXL repo at a pinned commit. |
-| `LICENSE` | MIT, covers only the scripts in this repo. NVIDIA SGXL and the model weights inherit their upstream licenses (non-commercial). |
+| `Dockerfile` | Linux reproduction path. Installs torch from the cu118 wheel index and a minimal Linux-clean dep set (does NOT consume `requirements.txt`).  Clones the official SGXL repo (`autonomousvision/stylegan-xl`) at a pinned commit. |
+| `LICENSE` | MIT, covers only the scripts in this repo. The SGXL code (`autonomousvision/stylegan-xl`) and the model weights inherit their upstream licenses (non-commercial). |
 
 The weights pkl (`snap_noalign_best_kimg001904.pkl`, ~1.06 GB) is **not** in
 the repo — it exceeds the GitHub 100 MB single-file limit and the 5 GB repo
