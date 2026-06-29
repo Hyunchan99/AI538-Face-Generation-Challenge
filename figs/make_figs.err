@@ -1,0 +1,10 @@
+C:\Users\c_hc1\miniconda3\envs\stylegan2\lib\site-packages\torch\utils\cpp_extension.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+C:\Users\c_hc1\miniconda3\envs\stylegan2\lib\site-packages\torch\utils\cpp_extension.py:359: UserWarning: Error checking compiler version for cl: 'cp1' codec can't decode bytes in position 0--1: No mapping for the Unicode character exists in the target code page.
+  warnings.warn(f'Error checking compiler version for {compiler}: {error}')
+D:\datasets\celebvhq\submission_repo\figs\make_figs.py:54: DeprecationWarning: 'mode' parameter is deprecated and will be removed in Pillow 13 (2026-10-15)
+  Image.fromarray(grid, 'RGB').save(out_path, format='PNG', optimize=False)
+D:\datasets\celebvhq\submission_repo\figs\make_figs.py:171: DeprecationWarning: 'mode' parameter is deprecated and will be removed in Pillow 13 (2026-10-15)
+  canvas_img = Image.fromarray(canvas, 'RGB')
+D:\datasets\celebvhq\submission_repo\figs\make_figs.py:193: DeprecationWarning: 'mode' parameter is deprecated and will be removed in Pillow 13 (2026-10-15)
+  Image.fromarray(canvas, 'RGB').save(out_path, format='PNG', optimize=False)
