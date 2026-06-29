@@ -39,8 +39,20 @@ StyleGAN-XL noalign fine-tune output uploaded to the CelebV-HQ leaderboard.
 
 The weights pkl (`snap_noalign_best_kimg001904.pkl`, ~1.06 GB) is **not** in
 the repo — it exceeds the GitHub 100 MB single-file limit and the 5 GB repo
-soft cap. Distribute it separately (release attachment, Google Drive, or
-academic mirror).
+soft cap. It is distributed as a **GitHub Release asset**:
+
+- **Download**: https://github.com/Hyunchan99/AI518-Face-Generation-Challenge/releases/tag/weights-v1
+- **File**: `snap_noalign_best_kimg001904.pkl`
+- **SHA256**: `88b5e5086e0803a2fe59a665cc20bb476a8cc97b5506256aae5cf7d437b76ced`
+
+After downloading, verify the hash and pass the local path via `--snapshot=...`
+in the reproduction steps below. Example (PowerShell):
+
+```powershell
+gh release download weights-v1 -R Hyunchan99/AI518-Face-Generation-Challenge
+(Get-FileHash snap_noalign_best_kimg001904.pkl -Algorithm SHA256).Hash
+# expect: 88B5E5086E0803A2FE59A665CC20BB476A8CC97B5506256AAE5CF7D437B76CED
+```
 
 ## Reproduction — Windows (original environment)
 
